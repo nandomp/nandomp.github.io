@@ -55,13 +55,11 @@
 
 - year: 2026
   type: conference
-  title: "Paper published at [DS 2026](https://discovery-science.org/): “Size-Constrained Clustering via Bat Algorithm Optimization”"
-  url: https://doi.org/10.1007/978-3-032-41086-3_45
+  title: "Two papers accepted at [Discovery Science (DS 2026)](https://discovery-science.org/) and [IBERAMIA 2026](https://www.iberamia.org/iberamia/iberamia2026/)"
   note: >-
-    Springer LNCS 17130, pp. 702–717. Also accepted at
-    [IBERAMIA 2026](https://www.iberamia.org/iberamia/iberamia2026/):
-    *"GClus: Enforcing Explicit Size Constraints in Graph Clustering through
-    Structural Refinement"*.
+    *"Size-Constrained Clustering via Bat Algorithm Optimization"* (DS 2026)
+    and *"GClus: Enforcing Explicit Size Constraints in Graph Clustering
+    through Structural Refinement"* (IBERAMIA 2026).
 
 - year: 2026
   type: conference
