@@ -23,6 +23,21 @@
 #              Poster, BibTeX, Appendix.
 # ==========================================================================
 
+- year: 2027
+  entries:
+
+    - title: Continual Learning Requires Evaluating Trajectories
+      url: https://cl-eval.github.io/
+      authors: Lorenzo Pacchiardi, Patricia Paskov, Seán Ó hÉigeartaigh, Fernando Martínez-Plumed, Katherine M. Collins, Fazl Barez, Jonathan Prunty, Matteo G. Mecattaf, Zafeirios Fountas, Risto Uuk, Sanmi Koyejo, Cozmin Ududec, José Hernández-Orallo
+      venue: International Association for Safe and Ethical AI Conference (IASEAI 2027)
+      venue_url: https://www.iaseai.org/
+      details: Non-archival, poster
+      type: conference
+      links:
+        - {label: DOI, url: "https://doi.org/10.5281/zenodo.20344324"}
+        - {label: PDF, url: "https://zenodo.org/records/20344324/files/paper.pdf"}
+        - {label: Project, url: "https://cl-eval.github.io/"}
+
 - year: 2026
   entries:
 
@@ -152,6 +167,13 @@
       venue_url: https://www.iberamia.org/iberamia/iberamia2026/
       type: conference
 
+    - title: "AI-Powered Scaffolding for Digital Reading: Navigation, Evaluation, and Integration"
+      authors: Lucia Fau, Alejandro Hervas, Fernando Martínez-Plumed, Carlos Monserrat, Laura Gil, Amelia Maña, John Sabatini, Ladislao Salmerón
+      venue: International Conference on Education Technology and Computers (ICETC 2026)
+      venue_url: https://www.icetc.org/
+      details: IEEE, to appear
+      type: conference
+
     - title: Pre-Generation LLM Failure Prediction Under Distribution Shift
       url: https://qcds-2026.github.io/proceedings/10Moros-Daval.pdf
       authors: Yael Moros-Daval, Álvaro David Gómez Antón, Kexin Jiang-Chen, Cèsar Ferri, José Hernández-Orallo, Fernando Martínez-Plumed
@@ -174,6 +196,17 @@
       venue_url: https://publications.jrc.ec.europa.eu/
       details: European Commission, 2026/02, JRC145832
       type: report
+
+    - title: "Open Problems in AI Evaluation: Exploring Sovereign vs AI-mediated Research Agendas"
+      url: https://ai-evaluation.org/research-agenda
+      authors: José Hernández-Orallo, Xiting Wang, Jindong Wang, Joel Z. Leibo, Changsheng Liu, Fernando Martínez-Plumed, Lorenzo Pacchiardi, Jonathan Prunty, Mengyue Wu, Linyi Yang, Xiaoyuan Yi, Alexandra Abbas, Adrian Arnaiz-Rodriguez, Lucy Cheke, Sanmi Koyejo, Seán Ó hÉigeartaigh, Anka Reuel, Jose Such, Mohammad Taufeeque, Marko Tešić, Zack Tidler, Sang Truong, Joaquin Vanschoren, Jerome Wynne, Fazl Barez, Jessica Bergs, Miles Brundage, Ryan Burnell, Thomas G. Dietterich, Adam Gleave, Zhendong Mao, Melanie Mitchell, Patricia Paskov, Jaime Raldua Veuthey, Jérémy Scheurer, Cozmin Ududec, Ji-Rong Wen, Xing Xie, Kai Yu, Wayne Xin Zhao, Andreina Gómez Torres
+      venue: International Programme on AI Evaluation
+      venue_url: https://ai-evaluation.org/
+      details: Research agenda, December 2026
+      type: report
+      links:
+        - {label: PDF, url: "https://ai-evaluation.org/s/Open-Problems-in-AI-Evaluation_Dec-8-2026.pdf"}
+        - {label: Project, url: "https://agenda.ai-evaluation.org"}
 
     - title: "A Battery for AI Propensity Measurement: Rubrics, Synthetic Item Banks, and Annotations"
       url: https://arxiv.org/abs/2610.34614

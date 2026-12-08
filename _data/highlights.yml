@@ -34,6 +34,19 @@
 # ---------------------------------------------------------------- 2026 ----
 
 - year: 2026
+  type: report
+  title: "Research agenda published: “Open Problems in AI Evaluation: Exploring Sovereign vs AI-mediated Research Agendas”"
+  url: https://ai-evaluation.org/research-agenda
+  venue: International Programme on AI Evaluation
+  venue_url: https://ai-evaluation.org/
+  note: >-
+    A taxonomy of 39 open problems in AI evaluation across seven
+    categories, with an [open platform](https://agenda.ai-evaluation.org)
+    to propose challenges, set priorities and track progress.
+  links:
+    - {label: PDF, url: "https://ai-evaluation.org/s/Open-Problems-in-AI-Evaluation_Dec-8-2026.pdf"}
+
+- year: 2026
   type: journal
   title: "Paper published: “A Rising Tide: Revisiting the Occupational Impact of AI in the Generative Era”"
   url: https://www.sciencedirect.com/science/article/pii/S0954349X26001396
