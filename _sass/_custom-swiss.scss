@@ -211,11 +211,12 @@ body [data-type="journal"] .badge--type:before {
   background: var(--h-sig);
 }
 
-/* Reports get a grey mark (the palette's muted tone) so they stand apart
+/* Reports and preprints get a light grey mark so they stand apart
    from journals (vermilion) and conferences/workshops (ink). */
-body [data-type="report"] .badge--type:before {
-  background: #9b9a94;  /* clearly lighter than ink */
-  background: color-mix(in srgb, var(--h-ink) 38%, var(--h-bg));
+body [data-type="report"] .badge--type:before,
+body [data-type="preprint"] .badge--type:before {
+  background: #b9b8b2;  /* light grey */
+  background: color-mix(in srgb, var(--h-ink) 25%, var(--h-bg));
 }
 
 /* --------------------------------------------------------------------------
