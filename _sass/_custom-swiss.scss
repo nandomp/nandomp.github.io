@@ -211,6 +211,12 @@ body [data-type="journal"] .badge--type:before {
   background: var(--h-sig);
 }
 
+/* Reports get a grey mark (the palette's muted tone) so they stand apart
+   from journals (vermilion) and conferences/workshops (ink). */
+body [data-type="report"] .badge--type:before {
+  background: var(--h-muted);
+}
+
 /* --------------------------------------------------------------------------
    Masthead
    -------------------------------------------------------------------------- */
