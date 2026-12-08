@@ -214,7 +214,8 @@ body [data-type="journal"] .badge--type:before {
 /* Reports get a grey mark (the palette's muted tone) so they stand apart
    from journals (vermilion) and conferences/workshops (ink). */
 body [data-type="report"] .badge--type:before {
-  background: var(--h-muted);
+  background: #9b9a94;  /* clearly lighter than ink */
+  background: color-mix(in srgb, var(--h-ink) 38%, var(--h-bg));
 }
 
 /* --------------------------------------------------------------------------
