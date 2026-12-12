@@ -26,6 +26,13 @@
 - year: 2027
   entries:
 
+    - title: "Reading a hostile tender offer: sentiment-augmented forecasting of BBVA and Banco Sabadell"
+      authors: Jaime Martínez-Sánchez, Fernando Martínez-Plumed
+      venue: PeerJ Computer Science
+      venue_url: https://peerj.com/computer-science/
+      details: Accepted
+      type: journal
+
     - title: Continual Learning Requires Evaluating Trajectories
       url: https://cl-eval.github.io/
       authors: Lorenzo Pacchiardi, Patricia Paskov, Seán Ó hÉigeartaigh, Fernando Martínez-Plumed, Katherine M. Collins, Fazl Barez, Jonathan Prunty, Matteo G. Mecattaf, Zafeirios Fountas, Risto Uuk, Sanmi Koyejo, Cozmin Ududec, José Hernández-Orallo
@@ -776,6 +783,24 @@
       links:
         - {label: DOI, url: "https://doi.org/10.1016/j.tele.2020.101525"}
 
+    - title: "CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories"
+      url: https://doi.org/10.1109/TKDE.2019.2962680
+      authors: Fernando Martínez-Plumed, Lidia Contreras-Ochando, Cèsar Ferri, José Hernández-Orallo, Meelis Kull, Nicolas Lachiche, María José Ramírez-Quintana, Peter Flach
+      venue: IEEE Transactions on Knowledge and Data Engineering (TKDE)
+      venue_url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69
+      type: journal
+      links:
+        - {label: DOI, url: "https://doi.org/10.1109/TKDE.2019.2962680"}
+
+    - title: "Special Issue on Artificial Intelligence, Paving the Way to the Future"
+      authors: Amparo Alonso-Betanzos, Pedro Cabalar, Graçaliz Pereira Dimuro, Marcos García, José Hernández-Orallo, Raquel Hervás, Ángeles Manjarés, Fernando Martínez-Plumed, Inmaculada Mora-Jiménez, Miquel Sànchez-Marrè
+      venue: International Journal of Interactive Multimedia and Artificial Intelligence (IJIMAI)
+      venue_url: https://www.ijimai.org/
+      details: "Vol. 6(5), pp. 4–7. Editor's note (guest editors of the special issue)"
+      type: journal
+      links:
+        - {label: DOI, url: "https://doi.org/10.9781/ijimai.2021.02.014"}
+
     - title: "Project-Based Learning for Scaffolding Data Scientists' Skills"
       url: https://ieeexplore.ieee.org/document/9569289
       authors: Fernando Martínez-Plumed, José Hernández-Orallo
@@ -834,17 +859,27 @@
       links:
         - {label: PDF, url: "http://jidinf.webs.upv.es/wp-content/uploads/2021/11/Actas_JIDINF2021.pdf"}
 
+    - title: Fairness and Missing Values
+      url: https://arxiv.org/abs/1905.12728
+      authors: Fernando Martínez-Plumed, Cèsar Ferri, David Nieves, José Hernández-Orallo
+      venue: arXiv
+      venue_url: https://arxiv.org/
+      details: "CoRR abs/1905.12728"
+      type: preprint
+      links:
+        - {label: arXiv, url: "https://arxiv.org/abs/1905.12728"}
+
+    - title: Compute and Energy Consumption Trends in Deep Learning Inference
+      authors: Radosvet Desislavov, Fernando Martínez-Plumed, José Hernández-Orallo
+      venue: arXiv
+      venue_url: https://arxiv.org/
+      details: "arXiv:2109.05472"
+      type: preprint
+      links:
+        - {label: arXiv, url: "https://arxiv.org/abs/2109.05472"}
+
 - year: 2020
   entries:
-
-    - title: "CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories"
-      url: https://doi.org/10.1109/TKDE.2019.2962680
-      authors: Fernando Martínez-Plumed, Lidia Contreras-Ochando, Cèsar Ferri, José Hernández-Orallo, Meelis Kull, Nicolas Lachiche, María José Ramírez-Quintana, Peter Flach
-      venue: IEEE Transactions on Knowledge and Data Engineering (TKDE)
-      venue_url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69
-      type: journal
-      links:
-        - {label: DOI, url: "https://doi.org/10.1109/TKDE.2019.2962680"}
 
     - title: "Dual Indicators to Analyse AI Benchmarks: Difficulty, Discrimination, Ability and Generality"
       url: https://doi.org/10.1109/TG.2018.2883773
@@ -982,6 +1017,12 @@
       links:
         - {label: PDF, url: "http://dmip.webs.upv.es/EPAI2020/papers/EPAI_2020_paper_16.pdf"}
 
+    - title: "Measuring the occupational impact of AI beyond automation: tasks, cognitive abilities and AI benchmarks"
+      authors: Songül Tolan, Annarosa Pesole, Fernando Martínez-Plumed, Enrique Fernández-Macías, José Hernández-Orallo, Emilia Gómez
+      venue: LISER-IAB Conference on Digital Transformations and the Future of Work
+      venue_url: https://iab.de/en/iab-veranstaltungen/1st-liser-iab-conference-on-digital-transformation-and-the-future-of-work-2/
+      type: workshop
+
 - year: 2019
   entries:
 
@@ -1035,16 +1076,6 @@
       type: workshop
       links:
         - {label: Paper, url: "https://renir.carloalberto.org/news/3rd-renir-workshop/"}
-
-    - title: Fairness and Missing Values
-      url: https://arxiv.org/abs/1905.12728
-      authors: Fernando Martínez-Plumed, Cèsar Ferri, David Nieves, José Hernández-Orallo
-      venue: arXiv
-      venue_url: https://arxiv.org/
-      details: "CoRR abs/1905.12728"
-      type: preprint
-      links:
-        - {label: arXiv, url: "https://arxiv.org/abs/1905.12728"}
 
 - year: 2018
   entries:
@@ -1119,11 +1150,12 @@
       links:
         - {label: Paper, url: "http://hdl.handle.net/10251/104672"}
 
-    - title: "El uso de las herramientas big data en la lucha contra la corrupción — Sistema de Alertas Tempranas de la Generalitat Valenciana"
+    - title: "La estructura informática del Sistema de Alertas Tempranas"
       url: https://pti.clad.org/web/congreso.php/paneles-aprobados-detalle/2887
       authors: Fernando Martínez-Plumed, Jon Ander Gómez, Cèsar Ferri
-      venue: Congreso Internacional del CLAD sobre la Reforma del Estado y de la Administración Pública
+      venue: XXIII Congreso Internacional del CLAD sobre la Reforma del Estado y de la Administración Pública
       venue_url: https://www.clad.org/congresos/
+      details: "Panel: El uso de las herramientas big data en la lucha contra la corrupción"
       type: conference
       links:
         - {label: Paper, url: "https://pti.clad.org/web/congreso.php/paneles-aprobados-detalle/2887"}
@@ -1419,15 +1451,15 @@
 - year: 2014
   entries:
 
-    - title: "Knowledge acquisition with forgetting: an incremental and developmental setting"
-      url: https://dx.doi.org/10.1109/ICMLA.2014.23
+    - title: A knowledge growth and consolidation framework for lifelong machine learning systems
+      url: https://doi.org/10.1109/ICMLA.2014.23
       authors: Fernando Martínez-Plumed, Cèsar Ferri, José Hernández-Orallo, María José Ramírez-Quintana
       venue: IEEE International Conference on Machine Learning and Applications (ICMLA 2014)
       venue_url: https://www.icmla-conference.org/
       details: pp. 111–116
       type: conference
       links:
-        - {label: DOI, url: "https://dx.doi.org/10.1109/ICMLA.2014.23"}
+        - {label: DOI, url: "https://doi.org/10.1109/ICMLA.2014.23"}
         - {label: Slides, url: "/papers/ICMLA14_slides.pdf"}
         - {label: BibTeX, url: "/papers/ICMLA14.bib"}
 
@@ -1494,6 +1526,12 @@
         - {label: DOI, url: "https://dx.doi.org/10.1007/978-3-642-37382-4_1"}
         - {label: Slides, url: "/papers/NFMCP12_slides.pdf"}
         - {label: BibTeX, url: "/papers/NFCMP2012_LNCS.bib"}
+
+    - title: Towards the definition of learning systems with configurable operators and heuristics
+      authors: Fernando Martínez-Plumed, Cèsar Ferri, José Hernández-Orallo, María José Ramírez-Quintana
+      venue: International Workshop on New Frontiers in Mining Complex Patterns (NFMCP 2012) @ ECML-PKDD
+      venue_url: https://dblp.org/db/conf/pkdd/nfmcp2012.html
+      type: workshop
 
 - year: 2011
   entries:
