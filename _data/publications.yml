@@ -1046,7 +1046,7 @@
       links:
         - {label: DOI, url: "https://doi.org/10.1007/978-3-030-46133-1_44"}
 
-    - title: "ABK-ADAPT: Dynamic Background Knowledge for Automating Data Transformation"
+    - title: "BK-ADAPT: Dynamic Background Knowledge for Automating Data Transformation"
       url: https://doi.org/10.1007/978-3-030-46133-1_45
       authors: Lidia Contreras-Ochando, Cèsar Ferri, José Hernández-Orallo, Fernando Martínez-Plumed, María José Ramírez-Quintana
       venue: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD 2019)
