@@ -26,13 +26,6 @@
 - year: 2027
   entries:
 
-    - title: "Reading a hostile tender offer: sentiment-augmented forecasting of BBVA and Banco Sabadell"
-      authors: Jaime Martínez-Sánchez, Fernando Martínez-Plumed
-      venue: PeerJ Computer Science
-      venue_url: https://peerj.com/computer-science/
-      details: Accepted
-      type: journal
-
     - title: "The price of ability: measuring the token cost of machine cognition"
       url: https://doi.org/10.1016/j.neucom.2026.136093
       authors: Fernando Martínez-Plumed
@@ -42,6 +35,13 @@
       type: journal
       links:
         - {label: DOI, url: "https://doi.org/10.1016/j.neucom.2026.136093"}
+
+    - title: "Reading a hostile tender offer: sentiment-augmented forecasting of BBVA and Banco Sabadell"
+      authors: Jaime Martínez-Sánchez, Fernando Martínez-Plumed
+      venue: PeerJ Computer Science
+      venue_url: https://peerj.com/computer-science/
+      details: Accepted
+      type: journal
 
     - title: Continual Learning Requires Evaluating Trajectories
       url: https://cl-eval.github.io/
