@@ -667,8 +667,9 @@ a.card:hover .card__title {
   color: var(--type-informal-fg);
 }
 
-/* Book chapters and theses share the book coral. */
+/* Book chapters, books and theses share the book coral. */
 [data-type="chapter"] .badge--type,
+[data-type="book"] .badge--type,
 [data-type="thesis"] .badge--type {
   background: var(--type-book-bg);
   color: var(--type-book-fg);

@@ -15,7 +15,7 @@
 #   venue_url  required. Journal or conference series homepage (DBLP when the
 #              series has no stable official site).
 #   details    optional. Volume / issue / pages / publisher / status.
-#   type       required. journal | conference | workshop | chapter |
+#   type       required. journal | conference | workshop | chapter | book |
 #              report | preprint | thesis
 #   award      optional. Rendered as a small highlighted badge.
 #   links      optional. Action pills, ALWAYS in this order:
@@ -190,6 +190,16 @@
       venue_url: https://www.icetc.org/
       details: IEEE, to appear
       type: conference
+
+    - title: "Evaluation, Deployment and Monitoring of Models"
+      url: https://www.amazon.com/dp/B0HXCPGZ5D
+      authors: Cèsar Ferri, Carlos Monserrat, Yael Moros-Daval, Félix Martí-Pérez, Daniel Romero-Alvarado, Fernando Martínez-Plumed
+      venue: Independently published
+      venue_url: https://www.amazon.com/dp/B0HXCPGZ5D
+      details: 378 pp., ISBN 979-8153489766, December 2026
+      type: book
+      links:
+        - {label: Paper, url: "https://www.amazon.com/dp/B0HXCPGZ5D"}
 
     - title: Pre-Generation LLM Failure Prediction Under Distribution Shift
       url: https://qcds-2026.github.io/proceedings/10Moros-Daval.pdf
