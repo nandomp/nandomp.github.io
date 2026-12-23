@@ -31,6 +31,15 @@
 #   links      optional. List of { label, url } rendered as extra badges.
 # ==========================================================================
 
+# ---------------------------------------------------------------- 2027 ----
+
+- year: 2027
+  type: journal
+  title: "Paper published: “The price of ability: measuring the token cost of machine cognition”"
+  url: https://doi.org/10.1016/j.neucom.2026.136093
+  venue: Neurocomputing
+  venue_url: https://www.sciencedirect.com/journal/neurocomputing
+
 # ---------------------------------------------------------------- 2026 ----
 
 - year: 2026

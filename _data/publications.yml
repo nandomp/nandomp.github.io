@@ -33,6 +33,16 @@
       details: Accepted
       type: journal
 
+    - title: "The price of ability: measuring the token cost of machine cognition"
+      url: https://doi.org/10.1016/j.neucom.2026.136093
+      authors: Fernando Martínez-Plumed
+      venue: Neurocomputing
+      venue_url: https://www.sciencedirect.com/journal/neurocomputing
+      details: Elsevier, article 136093, online first
+      type: journal
+      links:
+        - {label: DOI, url: "https://doi.org/10.1016/j.neucom.2026.136093"}
+
     - title: Continual Learning Requires Evaluating Trajectories
       url: https://cl-eval.github.io/
       authors: Lorenzo Pacchiardi, Patricia Paskov, Seán Ó hÉigeartaigh, Fernando Martínez-Plumed, Katherine M. Collins, Fazl Barez, Jonathan Prunty, Matteo G. Mecattaf, Zafeirios Fountas, Risto Uuk, Sanmi Koyejo, Cozmin Ududec, José Hernández-Orallo
